@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { ContactCTA } from "./components/ContactCTA";
 import { AboutSection } from "./components/AboutSection";
 import { Footer } from "./components/Footer";
@@ -60,6 +61,7 @@ export default function App() {
   return (
     <LanguageProvider>
       <AppContent />
+      <Analytics />
     </LanguageProvider>
   );
 }
